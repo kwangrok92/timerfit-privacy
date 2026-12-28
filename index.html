@@ -32,6 +32,9 @@
   }
   h2 { font-size: 1.1rem; margin: 0 0 8px; letter-spacing: -0.01em; }
   p { margin: 0; color: var(--muted); }
+  ul { margin: 0; padding-left: 1.2em; color: var(--muted); }
+  li + li { margin-top: 6px; }
+  p + p, p + ul, ul + p { margin-top: 10px; }
   a { color: var(--accent); text-decoration: none; }
   a:hover { text-decoration: underline; }
   .lang-sep { margin: 44px 0 20px; border: 0; border-top: 1px solid var(--border); }
@@ -44,29 +47,48 @@
   <!-- 한국어 -->
   <header>
     <h1>타이머핏 개인정보 처리방침</h1>
-    <div class="meta">앱: 타이머핏 (TimerFit) · 시행일: 2026년 7월 19일 · 최종 수정일: 2026년 12월 23일</div>
+    <div class="meta">앱: 타이머핏 (TimerFit) · 시행일: 2026년 7월 19일 · 최종 수정일: 2026년 12월 28일</div>
   </header>
 
   <div class="card">
     <h2>데이터 수집</h2>
-    <p>타이머핏은 앱 품질 개선을 위해 Firebase(Google) 분석·크래시 리포팅을 사용합니다. 앱 사용 통계, 기기·앱 식별자, 오류 진단 정보가 수집될 수 있습니다. Firebase는 IP 주소로 대략적인 지역(나라·도시 수준)을 추정해 통계에 씁니다. 정확한 위치(GPS)는 쓰지 않습니다. 이름·이메일 등 개인을 직접 식별하는 정보나 광고는 없습니다. Firebase가 처리하는 데이터는 Google 개인정보처리방침을 따릅니다.</p>
+    <p>타이머핏은 앱을 고치고 좋게 만들기 위해 Firebase(Google)의 분석과 오류 보고를 사용합니다. 계정이 없고, 광고와 광고 추적도 없습니다. 모으는 것은 다음과 같습니다.</p>
+    <ul>
+      <li>앱 사용: 앱을 처음 연 일과 쓴 시간, 연 화면, 위젯이나 링크로 연 일, 타이머·운동·세트 타이머를 시작하거나 멈추거나 끝낸 일과 그 방법, 종료 알림을 알람이나 알림으로 예약한 일, 알람 권한을 허용했는지, 루틴 편집을 열거나 저장한 일과 새 루틴인지</li>
+      <li>운동 요약: 타이머·운동·휴식 시간, 라운드와 세트 수, 목표 세트 수, 운동과 구간의 개수, 멈췄을 때까지 진행한 비율, 기본 프리셋·직접 만든 루틴·챌린지 가운데 무엇인지, 주간 목표 횟수와 그 목표를 채운 일, 연속 일수의 구간, 저장한 루틴 수의 구간</li>
+      <li>Apple Watch: 워치로 운동한 적이 있는지, 워치에서 타이머와 운동을 시작한 횟수, 문자판에서 앱을 연 횟수, 그 횟수를 센 날수, 아이폰으로 전달된 운동 기록의 수</li>
+      <li>1.13.0 버전부터: 횟수를 적은 칸의 수와 그 루틴에서 처음 적은 것인지, 전에 한 루틴을 다시 끝낸 일과 그 루틴에 횟수를 적은 적이 있는지, 운동 탭에서 어떤 카드로 시작했는지, 박자를 켜거나 끈 일</li>
+      <li>기기: 기종, 운영체제와 앱 버전, 언어, 인터넷 연결 종류, 앱을 설치할 때 만들어지는 식별자, 이 기기에 있는 같은 개발자의 앱들이 함께 쓰는 식별자(IDFV), IP 주소로 추정한 대략적인 지역(나라·도시 수준). 정확한 위치(GPS)는 쓰지 않습니다.</li>
+      <li>오류: 오류가 난 위치, 그때의 기기 상태와 바로 전까지의 앱 사용</li>
+    </ul>
+    <p>직접 지은 루틴과 운동의 이름, 적어 둔 횟수(몇 개 했는지)는 보내지 않습니다. 이름이나 이메일처럼 누구인지 바로 알 수 있는 정보도 앱이 모으지 않습니다. Firebase가 처리하는 데이터는 Google 개인정보처리방침을 따릅니다.</p>
+  </div>
+
+  <div class="card">
+    <h2>보관과 삭제</h2>
+    <p>사용 통계의 낱낱의 기록은 2개월, 사용 통계에서 식별자에 묶인 정보는 마지막으로 쓴 날부터 14개월, 오류 기록은 90일 동안 보관하고 그 뒤 차례로 지웁니다. 여러 사람을 합친 통계는 더 오래 남습니다.</p>
+    <p>앱을 삭제하면 더 모으지 않습니다. 이미 모인 것의 삭제를 바라시면 아래 문의로 알려 주세요. 통계에는 이름이나 연락처가 없어 어느 것이 본인의 것인지 찾지 못할 수 있습니다.</p>
   </div>
 
   <div class="card">
     <h2>저장되는 정보</h2>
-    <p>타이머 최근 사용 시간, 직접 만든 운동·루틴, 운동 기록(플랭크 30일 챌린지 진행 포함), 앱 설정값은 오직 기기 내부에만 저장되며 앱을 삭제하면 함께 지워집니다. Apple Watch 앱을 함께 쓰면 루틴은 아이폰에서 워치로, 운동 기록은 워치에서 아이폰으로 전달되어 두 기기에 각각 저장됩니다.</p>
+    <p>타이머 최근 사용 시간, 직접 만든 운동·루틴, 운동 기록(플랭크 30일 챌린지 진행과, 1.13.0 버전부터 적어 둔 횟수 포함), 앱 설정값은 기기 안에 저장되며 앱을 삭제하면 함께 지워집니다. 이 가운데 밖으로 나가는 것은 위 '데이터 수집'에 적은 것뿐입니다. iCloud나 컴퓨터로 기기를 백업하면 그 백업에도 들어갈 수 있습니다.</p>
+    <p>Apple Watch 앱을 함께 쓰면 루틴은 아이폰에서 워치로, 운동 기록은 워치에서 아이폰으로 전달되어 두 기기에 각각 저장됩니다.</p>
   </div>
 
   <div class="card">
-    <h2>알림 권한</h2>
-    <p>타이머 종료와 운동 중 구간·라운드 전환을 알리기 위해 로컬 알림 권한을 사용합니다. 이 알림은 기기 내에서만 처리되며 서버로 전송되지 않습니다.</p>
+    <h2>권한</h2>
+    <ul>
+      <li>알림: 타이머 종료, 운동 중 구간·라운드 전환, 세트 사이 휴식이 끝난 것을 알리기 위해 로컬 알림 권한을 사용합니다. 이 알림은 기기 내에서만 처리되며 서버로 전송되지 않습니다.</li>
+      <li>알람(iOS 26 이상): 무음 모드에서도 타이머 종료를 놓치지 않도록 시스템 알람 권한을 사용합니다.</li>
+      <li>건강(Apple Watch): 손목을 내려도 운동 타이머가 멈추지 않도록 시스템의 운동 세션을 쓰고, 이를 위해 건강 권한을 묻습니다. 건강 데이터는 읽지도 저장하지도 않습니다.</li>
+    </ul>
   </div>
 
   <div class="card">
     <h2>문의</h2>
-    <p>개인정보 처리방침에 대한 문의는
-      <a href="https://github.com/kwangrok92/timerfit-privacy/issues">github.com/kwangrok92/timerfit-privacy/issues</a>
-      또는 앱 설정 탭의 문의·피드백을 통해 전달할 수 있습니다.</p>
+    <p>개인정보 처리방침에 대한 문의는 <a href="https://github.com/kwangrok92/timerfit-privacy/issues">github.com/kwangrok92/timerfit-privacy/issues</a>(누구나 볼 수 있는 게시판입니다) 또는 앱 설정 탭의 문의·피드백을 통해 전달할 수 있습니다.</p>
+    <p>문의·피드백은 외부 설문 서비스 Tally의 페이지를 엽니다. 적어 주신 의견과, 답을 받고 싶어 직접 남긴 이메일·전화번호는 Tally에 저장되며 답을 드리고 앱을 고치는 데만 씁니다.</p>
   </div>
 
   <hr class="lang-sep">
@@ -74,29 +96,48 @@
   <!-- English -->
   <header>
     <h1>TimerFit Privacy Policy</h1>
-    <div class="meta">App: TimerFit (TimerFit) · Effective: July 19, 2026 · Last updated: December 23, 2026</div>
+    <div class="meta">App: TimerFit · Effective: July 19, 2026 · Last updated: December 28, 2026</div>
   </header>
 
   <div class="card">
     <h2>Data Collection</h2>
-    <p>To improve app quality, TimerFit uses Firebase (Google) Analytics and Crashlytics. App usage statistics, device/app identifiers, and error diagnostics may be collected. Firebase estimates your approximate region (country or city level) from your IP address for statistics. Precise location (GPS) is never used. No directly identifying information (such as your name or email) is collected, and there are no ads. Data processed by Firebase is subject to Google's privacy policy.</p>
+    <p>To fix and improve the app, TimerFit uses Firebase (Google) Analytics and Crashlytics. There are no accounts, no ads and no ad tracking. The following is collected:</p>
+    <ul>
+      <li>App use: the first time you open the app and how long you use it; screens you open; opening the app from a widget or link; starting, stopping or finishing a timer, workout or set timer, and how you did it; scheduling an end alert as an alarm or a notification; whether you allowed alarms; and opening the routine editor or saving a routine, and whether it was new</li>
+      <li>Workout summary: timer, workout and rest lengths; number of rounds and sets; your set goal; number of exercises and intervals; how far you got when you stopped; whether it was a built-in preset, your own routine or the challenge; your weekly goal and when you reach it; a range for your streak; and a range for how many routines you have saved</li>
+      <li>Apple Watch: whether you have worked out with your watch; how many times you started timers and workouts on it and opened the app from the watch face; how many days those counts cover; and how many workouts were sent to your iPhone</li>
+      <li>From version 1.13.0: how many rep fields you filled in and whether it was the first time for that routine; finishing a routine you have done before and whether you had logged reps for it; which card on the Workout tab you started from; and turning the beat on or off</li>
+      <li>Device: device model; system and app version; language; type of internet connection; an identifier created when the app is installed; an identifier shared by the same developer's apps on your device (IDFV); and your approximate region (country or city level), estimated from your IP address. Precise location (GPS) is never used.</li>
+      <li>Errors: where an error happened, the state of the device at that time and how the app was used just before it</li>
+    </ul>
+    <p>The names you give to routines and exercises, and the reps you log, are never sent. The app does not collect directly identifying information such as your name or email. Data processed by Firebase is subject to Google's privacy policy.</p>
+  </div>
+
+  <div class="card">
+    <h2>Retention and Deletion</h2>
+    <p>Individual usage records are kept for 2 months, usage statistics tied to an identifier for 14 months after your last use, and error reports for 90 days. They are then removed over time. Combined statistics are kept longer.</p>
+    <p>Deleting the app stops further collection. To ask for deletion of data already collected, please contact us below. The statistics contain no name or contact details, so we may not be able to tell which records are yours.</p>
   </div>
 
   <div class="card">
     <h2>Stored Information</h2>
-    <p>Your recent timer durations, custom exercises and routines, workout history (including 30-Day Plank Challenge progress), and app settings are stored only on your device and are removed when you delete the app. If you also use the Apple Watch app, routines are sent from your iPhone to your watch and workout history is sent from your watch to your iPhone, and each device keeps its own copy.</p>
+    <p>Your recent timer durations, custom exercises and routines, workout history (including 30-Day Plank Challenge progress and, from version 1.13.0, the reps you log), and app settings are stored on your device and are removed when you delete the app. The only parts that leave your device are those listed under Data Collection. If you back up your device to iCloud or a computer, the backup may include this data.</p>
+    <p>If you also use the Apple Watch app, routines are sent from your iPhone to your watch and workout history is sent from your watch to your iPhone, and each device keeps its own copy.</p>
   </div>
 
   <div class="card">
-    <h2>Notification Permission</h2>
-    <p>Local notification permission is used to alert you when a timer ends and when an interval or round changes during a workout. These notifications are handled entirely on-device and are never sent to any server.</p>
+    <h2>Permissions</h2>
+    <ul>
+      <li>Notifications: local notification permission is used to alert you when a timer ends, when an interval or round changes during a workout, and when the rest between sets is over. These notifications are handled entirely on-device and are never sent to any server.</li>
+      <li>Alarms (iOS 26 or later): the system alarm permission is used so you don't miss the end of a timer, even in Silent Mode.</li>
+      <li>Health (Apple Watch): the app uses a system workout session so the workout timer keeps running when you lower your wrist, and this requires asking for Health permission. The app does not read or save any Health data.</li>
+    </ul>
   </div>
 
   <div class="card">
     <h2>Contact</h2>
-    <p>For questions about this policy, please reach out via
-      <a href="https://github.com/kwangrok92/timerfit-privacy/issues">github.com/kwangrok92/timerfit-privacy/issues</a>
-      or the Feedback option in the app's Settings tab.</p>
+    <p>For questions about this policy, please reach out via <a href="https://github.com/kwangrok92/timerfit-privacy/issues">github.com/kwangrok92/timerfit-privacy/issues</a> (a public board that anyone can read) or Contact &amp; Feedback in the app's Settings tab.</p>
+    <p>Contact &amp; Feedback opens a page on Tally, an external form service. Your comments, and any email or phone number you choose to leave for a reply, are stored by Tally and used only to answer you and improve the app.</p>
   </div>
 
   <footer>© 2026 타이머핏 · TimerFit</footer>
